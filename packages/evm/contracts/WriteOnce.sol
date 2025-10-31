@@ -72,7 +72,7 @@ library WriteOnce {
     ) private pure returns (address) {
         bytes32 hash = keccak256(
             abi.encodePacked(
-                bytes1(0xff),
+                bytes1(0x41),
                 SINGLETON_FACTORY,
                 SALT,
                 keccak256(creationBytecode)
